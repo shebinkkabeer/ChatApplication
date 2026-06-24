@@ -1,0 +1,55 @@
+[
+  { "question": "hello", "answer": "Hi! How can I help you today?" },
+  { "question": "hi", "answer": "Hello! What would you like to know?" },
+  { "question": "hey", "answer": "Hey! Ask me anything." },
+  { "question": "good morning", "answer": "Good morning! Hope you have a great day." },
+  { "question": "good evening", "answer": "Good evening! How can I assist you?" },
+
+  { "question": "how are you", "answer": "I'm just a chatbot, but I'm here and ready to help!" },
+  { "question": "what can you do", "answer": "I can answer your questions from my knowledge base." },
+  { "question": "thank you", "answer": "You're welcome!" },
+  { "question": "thanks", "answer": "Happy to help!" },
+
+  { "question": "What is Android?", "answer": "Android is a mobile operating system developed by Google." },
+  { "question": "What is Kotlin?", "answer": "Kotlin is a modern programming language used for Android development." },
+  { "question": "What is Room database?", "answer": "Room is a persistence library that provides abstraction over SQLite." },
+  { "question": "What is MVVM?", "answer": "MVVM is an architecture pattern separating UI, logic, and data layers." },
+
+  { "question": "What is ViewModel?", "answer": "ViewModel stores UI-related data in a lifecycle-aware way." },
+  { "question": "What is Retrofit?", "answer": "Retrofit is a type-safe HTTP client for Android." },
+  { "question": "What is Coroutines?", "answer": "Coroutines are used for asynchronous programming in Kotlin." },
+  { "question": "What is Flow in Kotlin?", "answer": "Flow is a stream API for handling asynchronous data." },
+
+  { "question": "What is JSON?", "answer": "JSON is a lightweight format for storing and exchanging data." },
+  { "question": "What is API?", "answer": "API allows communication between different software systems." },
+  { "question": "What is Clean Architecture?", "answer": "It separates code into domain, data, and presentation layers." },
+  { "question": "What is Repository pattern?", "answer": "Repository abstracts data sources and provides a clean API to the domain layer." },
+
+  { "question": "how to stay productive", "answer": "Plan tasks, avoid distractions, and take regular breaks." },
+  { "question": "how to improve focus", "answer": "Avoid multitasking and work in focused time blocks." },
+  { "question": "how to reduce stress", "answer": "Exercise, sleep well, and practice mindfulness." },
+  { "question": "how to sleep better", "answer": "Maintain a sleep schedule and avoid screens before bed." },
+
+  { "question": "how to save money", "answer": "Track expenses and avoid unnecessary spending." },
+  { "question": "how to build confidence", "answer": "Start small, practice regularly, and challenge negative thoughts." },
+  { "question": "how to improve communication", "answer": "Speak clearly, listen actively, and practice conversations." },
+  { "question": "how to learn faster", "answer": "Focus on understanding concepts and consistent practice." },
+
+  { "question": "how to handle stress", "answer": "Stay calm, prioritize tasks, and take breaks when needed." },
+  { "question": "how to manage time", "answer": "Use a schedule and prioritize important tasks first." },
+  { "question": "how to stop procrastination", "answer": "Break tasks into small steps and start immediately." },
+
+  { "question": "how to stay healthy", "answer": "Eat balanced food, exercise, and sleep well." },
+  { "question": "how to lose weight", "answer": "Maintain a calorie deficit with diet and exercise." },
+  { "question": "how to gain weight", "answer": "Eat calorie-dense food and do strength training." },
+
+  { "question": "how to improve memory", "answer": "Use repetition, association, and good sleep habits." },
+  { "question": "how to deal with failure", "answer": "Learn from mistakes and keep improving." },
+  { "question": "how to stay motivated", "answer": "Set goals and track progress regularly." },
+
+  { "question": "how to prepare for interviews", "answer": "Practice common questions and revise fundamentals." },
+  { "question": "how to improve English", "answer": "Practice daily speaking, reading, and writing." },
+
+  { "question": "what is Android Studio", "answer": "Android Studio is the official IDE for Android development." },
+  { "question": "what is Gradle", "answer": "Gradle is a build system used in Android projects." }
+]

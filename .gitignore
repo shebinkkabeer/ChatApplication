@@ -1,0 +1,20 @@
+# Gradle
+.gradle/
+build/
+
+# Local properties
+local.properties
+
+# Android Studio
+*.iml
+.idea/
+*.hprof
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Kotlin
+kotlin-js-store/
